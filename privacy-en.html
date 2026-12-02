@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · ScoreStudio</title>
-<meta name="description" content="ScoreStudio privacy policy: fully offline, no data collected.">
+<meta name="description" content="ScoreStudio privacy policy: core features offline, no data collected.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3c6b'/%3E%3Ctext x='32' y='47' font-size='40' text-anchor='middle' fill='%23ffffff'%3E%E2%99%AA%3C/text%3E%3C/svg%3E">
 <meta name="referrer-policy" content="strict-origin-when-cross-origin">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ScoreStudio">
 <meta property="og:title" content="Privacy Policy · ScoreStudio">
-<meta property="og:description" content="ScoreStudio privacy policy: fully offline, no data collected.">
+<meta property="og:description" content="ScoreStudio privacy policy: core features offline, no data collected.">
 <meta property="og:url" content="https://caiyc-xd.github.io/ss-privacy/privacy-en.html">
 <meta property="og:image" content="https://caiyc-xd.github.io/ss-privacy/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -42,9 +42,11 @@
 <main>
 <h1>Privacy Policy</h1>
 <p><strong>ScoreStudio Privacy Policy</strong></p>
-<p>Effective date: September 25, 2026 Revised: November 10, 2026 (version 1.2) — this update only changes how scores are displayed, engraved and played (bend notation included); it adds <strong>no</strong> data collection, system permissions or third-party SDKs. The clauses below are identical to version 1.1. Applies to: ScoreStudio for iOS / iPadOS, bundle ID <code>com.triplint.scorestudio</code> Contact: caiyc_xd@126.com</p>
+<p>Effective date: September 25, 2026 Revised: December 2, 2026 (version 1.4) — this release adds (1) four optional consumable tips via StoreKit that <strong>unlock nothing</strong>, (2) a system review request after a playback finishes naturally, and (3) advanced repeat options and Coda/To Coda fixes. Payments and billing are handled entirely by Apple; the app does not collect or store payment information. The review request uses the system API and the app only keeps local throttling counters. Core score reading, playback and practice remain fully offline. No data collection, system permissions or third-party SDKs were added. Applies to: ScoreStudio for iOS / iPadOS, bundle ID <code>com.triplint.scorestudio</code> Contact: caiyc_xd@126.com</p>
+<h2>Availability by region (2026-12-02)</h2>
+<p>Mainland China: V1.2 / V1.3 were rejected over ICP filing and older builds were removed; the filing is being processed, so the app is temporarily unavailable on the mainland China App Store. Hong Kong, Macao, Taiwan and overseas: V1.3 is available; V1.4 is under review and will ship there first. This policy applies wherever the app can be downloaded; regional availability does not change any clause below.</p>
 <h2>1. In one sentence</h2>
-<p>ScoreStudio <strong>does not collect, store or transmit</strong> any of your personal data or usage data — everything stays on your device. The app is a <strong>fully offline</strong> sheet-music reader, player and practice tool.</p>
+<p>ScoreStudio <strong>does not collect, store or transmit</strong> any of your personal data or usage data — your scores and settings stay on your device. Core reading, playback and practice are <strong>fully offline</strong>; the only outbound connections are two system StoreKit paths — an optional tip you choose to send, and a system review request after a score finishes naturally. Both are handled by Apple.</p>
 <h2>2. What we collect</h2>
 <p><strong>Nothing.</strong> Specifically:</p>
 <ul>
@@ -53,11 +55,12 @@
 <li><strong>No location data.</strong></li>
 <li><strong>No usage analytics</strong> — no event tracking, no analytics, no crash reporting.</li>
 <li><strong>No access to the scores you open</strong> — we never see them.</li>
+<li><strong>No payment information</strong> — tips are handled by Apple&#x27;s StoreKit; the app never sees card, billing or payer details.</li>
 </ul>
 <h2>3. Permissions the app requests</h2>
 <p><strong>None.</strong> The app does not use the camera, photo library, microphone, location, contacts, calendars, reminders, Bluetooth or notifications, and it does not request App Tracking Transparency permission. <code>Info.plist</code> contains no usage-description keys, so no permission prompt ever appears.</p>
 <h2>4. Network access</h2>
-<p>The app has <strong>no networking capability</strong>: there is no networking code, no system network framework is linked, and no App Transport Security exceptions are declared. Your data therefore cannot be uploaded anywhere — including to us: we operate <strong>no</strong> server that collects user data.</p>
+<p>Reading, playback, practice and import/export <strong>do not use the network</strong>: there is no custom networking code and no App Transport Security exceptions; everything works in Airplane Mode. The only outbound connections are <strong>StoreKit system services</strong>, in two cases: (1) when you tap a tip button so iOS can query products and complete the purchase with Apple; (2) after a score finishes naturally, when the app calls the system review API under local throttling rules — iOS communicates with Apple, and the app never reads whether a prompt was shown. We operate <strong>no</strong> server that collects user data, and never upload your scores, settings or usage data.</p>
 <h2>5. Your scores and files</h2>
 <ul>
 <li>Scores you open or import through the system document picker are read and processed <strong>only inside the app&#x27;s sandbox on your device</strong>.</li>
@@ -66,7 +69,7 @@
 <li>Deleting the app deletes all of its local data.</li>
 </ul>
 <h2>6. Preferences stored on your device</h2>
-<p>To remember how you like to use the app, ScoreStudio stores a few settings locally using the system <code>UserDefaults</code>: interface language, zoom level, the paths of recently opened scores, and playback switches (metronome, loop, count-in, swing, sounding chord symbols, keeping the screen awake during playback).</p>
+<p>To remember how you like to use the app, ScoreStudio stores a few settings locally using the system <code>UserDefaults</code>: interface language, zoom level, the paths of recently opened scores, playback switches (metronome, loop, count-in, swing, sounding chord symbols, keeping the screen awake during playback), and three local review-throttling keys (<code>reviewCompletionCount</code>, <code>reviewLastRequestDate</code>, <code>reviewPromptedVersion</code>). The app never learns whether you actually rated or wrote a review.</p>
 <p>This information contains <strong>no personally identifying data</strong>, stays on your device, is readable only by the app, and is never uploaded. Deleting the app removes it.</p>
 <h2>7. Third-party content bundled with the app</h2>
 <p>The app ships the following resources; none of them involve network requests or data collection:</p>
@@ -76,13 +79,13 @@
 <li>Two built-in practice examples (G major scale and cadence; A harmonic minor scale and cadence) — generic scale and cadence figures, shipped as the original MusicXML files with no third-party copyright notice inside them.</li>
 </ul>
 <h2>8. Third-party SDKs, advertising and purchases</h2>
-<p>The app contains <strong>no third-party SDKs</strong>: no advertising, no analytics, no crash reporting, no social login, and no in-app purchases or subscriptions. It runs entirely on system frameworks and bundled resources.</p>
+<p>The app contains <strong>no third-party SDKs</strong>: no advertising, no analytics, no crash reporting and no social login. Since version 1.4 it offers <strong>four optional consumable tips</strong> through StoreKit; they <strong>unlock nothing</strong> and provide no extra content or service. Payments, billing and refunds are handled by Apple under its own privacy policy — the app never receives card details and keeps no purchase records on a server. It otherwise runs entirely on system frameworks and bundled resources.</p>
 <h2>9. Children&#x27;s privacy</h2>
 <p>Because the app collects no data at all, it <strong>does not collect personal information from children</strong> (including children under 13), and no parental-consent flow is required. Parents can let their children use it freely.</p>
 <h2>10. Your rights (GDPR / CCPA and similar)</h2>
 <p>Since we never receive and never hold any of your personal data, there is no data to access, correct, delete, restrict or export — and we do <strong>not</strong> sell or share personal data. If you have any question about this policy or about how the app handles data, please email us.</p>
 <h2>11. Data retention and international transfers</h2>
-<p>Not applicable: the app sends no data to any server and we store no data, so there is no retention period and no cross-border transfer to consider.</p>
+<p>The app itself sends no data to any server and stores no user data, so we hold no data subject to a retention period or cross-border transfer. Tip transactions are processed and retained by Apple under its terms and privacy policy; the app receives and keeps no transaction details.</p>
 <h2>12. Changes to this policy</h2>
 <p>If a future version introduces features that need network access or data collection, we will update this policy (with a new effective date shown on this page) <strong>before</strong> that version ships, and will make the change prominent inside the app. The version on this page is always the current one.</p>
 <h2>13. Contact</h2>

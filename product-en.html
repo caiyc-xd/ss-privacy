@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Product · ScoreStudio</title>
-<meta name="description" content="ScoreStudio: a fully offline sheet-music app for reading, playback and practice.">
+<meta name="description" content="ScoreStudio: a sheet-music app with offline core for reading, playback and practice.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3c6b'/%3E%3Ctext x='32' y='47' font-size='40' text-anchor='middle' fill='%23ffffff'%3E%E2%99%AA%3C/text%3E%3C/svg%3E">
 <meta name="referrer-policy" content="strict-origin-when-cross-origin">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ScoreStudio">
 <meta property="og:title" content="Product · ScoreStudio">
-<meta property="og:description" content="ScoreStudio: a fully offline sheet-music app for reading, playback and practice.">
+<meta property="og:description" content="ScoreStudio: a sheet-music app with offline core for reading, playback and practice.">
 <meta property="og:url" content="https://caiyc-xd.github.io/ss-privacy/product-en.html">
 <meta property="og:image" content="https://caiyc-xd.github.io/ss-privacy/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -41,14 +41,19 @@
 </header>
 <main>
 <h1>ScoreStudio</h1>
-<p class="lead">Sheet music for iPhone and iPad: read it, hear it, practise it. Completely offline.</p>
+<p class="lead">Sheet music for iPhone and iPad: read it, hear it, practise it. Core features offline.</p>
 <div class="card">
-<strong>No account · No network access · No permissions requested · No data collected</strong>
+<strong>No account · Core features need no network · No permissions requested · No data collected</strong>
 </div>
 <img src="shots/en-1.webp" alt="Score overview" width="2064" height="2752" fetchpriority="high">
 <img src="shots/en-2.webp" alt="Playing: transport with return-to-start, pause and resume" width="2064" height="2752" loading="lazy" decoding="async">
 <img src="shots/en-3.webp" alt="Note details: a read-only information panel" width="2064" height="2752" loading="lazy" decoding="async">
 <img src="shots/en-4.webp" alt="Scale practice with a cadence written the way graded tutors do it" width="2064" height="2752" loading="lazy" decoding="async">
+<div class="card" id="availability">
+<strong>Availability by region (2026-12-02)</strong>
+<p>Mainland China: V1.2 / V1.3 were rejected over ICP filing and older builds were removed; the filing is <b>being processed</b>, so the app is temporarily unavailable on the mainland China App Store.
+Hong Kong, Macao, Taiwan and overseas: V1.3 is available. V1.4 is under review; on approval it ships first outside mainland China, and mainland availability follows the filing.</p>
+</div>
 <h2>What it does</h2>
 <ul>
 <li><strong>Open and read</strong>: all three MusicXML formats (<code>.xml</code>, <code>.musicxml</code>, compressed <code>.mxl</code>), plus vector PDFs exported by notation software (experimental)</li>
@@ -58,7 +63,7 @@
 <li><strong>Transposing instruments made clear</strong>: on a B♭ trumpet or sax part the app labels the sounding pitch (“written B4 — sounds as A4”) and warns after import if the written score is a whole tone off</li>
 <li><strong>Handy transport</strong>: return to start, play / pause / resume; select a note first and playback starts there</li>
 <li><strong>Read-only note details</strong>: pitch, duration, voice and staff, position, articulations, dynamics, lyrics and chord symbols</li>
-<li><strong>Repeats done properly</strong>: repeat barlines, voltas, D.C. / D.S. al Fine and To Coda</li>
+<li><strong>Repeats done properly</strong>: repeat barlines, voltas, D.C. / D.S. al Fine and To Coda. Since 1.4 you can choose Follow score / Always replay / Classical, and text marks such as <code>con rep.</code> / <code>senza rep.</code> are understood. Ties and slurs next to repeat boundaries stay in sync with playback; irregular measures drive playback, metronome and the piano roll from the declared measure length</li>
 <li><strong>Practise</strong>: scales, arpeggios and chords in C / F / G major and their relative minors (up / down, 1–3 octaves, optional cadence), plus metronome, tempo, loop, swing and a piano roll</li>
 <li><strong>Key at a glance</strong>: a &quot;Key C major&quot; line under the title, with the number of key changes; practice scores state their mode</li>
 <li><strong>Tempo marks, edited in place</strong>: drag each mark, scale all by 50%–200%, set all to one BPM, or delete a single mark</li>
@@ -68,10 +73,20 @@
 </ul>
 <h2>Why ScoreStudio</h2>
 <ul>
-<li>Completely offline: no account, no ads, no analytics — your data never leaves the device</li>
-<li>Free, with no in-app purchases or subscriptions</li>
+<li>Core features offline: no account, no ads, no analytics — your data never leaves the device</li>
+<li>Free to download, no subscriptions; four optional in-app tips unlock nothing</li>
 <li>Chinese and English interface</li>
 </ul>
+<h2>Quick start (user guide)</h2>
+<p>1. <strong>Open a score</strong>: import <code>.mxl</code> / <code>.musicxml</code> / <code>.xml</code> / <code>.mscz</code> / <code>.mscx</code>, or a vector PDF (experimental); tap the bundled demo for an instant audition. 2. <strong>Listen and follow</strong>: set tempo (40–240) and start from the beginning or the selected note in Details; the red cursor follows playback and page turning is adjustable. 3. <strong>Choose your repeat convention</strong>: Settings ▸ Repeats offers Follow score / Always replay / Classical, plus an override switch to listen your way without editing the score. <code>con rep.</code> / <code>senza rep.</code> next to D.C./D.S. are understood. 4. <strong>Practise a passage</strong>: Settings ▸ Loop &amp; Passage sets the measure range and count; per-staff mute and volume, chord volume and the Roman-numeral chord switch live in Details. 5. <strong>Queue several pieces</strong>: More ▸ Playlist adds pieces from the score library; pick Forward / Reverse / Shuffle / Repeat one / Repeat all and enable continuous playback. The next piece starts automatically after one finishes; segment loop takes priority. 6. <strong>Export</strong>: PDF / PNG / MIDI / WAV / MusicXML / MSCZ via the system share sheet; transposing and per-part export apply to a copy only. 7. <strong>Support the developer</strong>: Settings ▸ Support the developer has four voluntary tips that unlock nothing; every feature is available to everyone, including in Airplane Mode.</p>
+<h3>Practice generator</h3>
+<p>More ▸ Practice offers scales, arpeggios and chords in C / F / G (plus their relative minors): choose ascending or descending, one to three octaves, and whether to end with a cadence. Bundled examples and dedicated repeat/jump scores are included too. Generated scores are new scores — play, loop or export them without touching the original.</p>
+<h3>Transposing export</h3>
+<p>Transposing export in the share sheet produces a copy shifted by semitones; the original score and current playback pitch stay unchanged. Note details for transposing instruments (B♭ trumpet / saxophone) show the concert pitch alongside the written note.</p>
+<h3>Per-part export</h3>
+<p>Choose &quot;export this part only&quot; in the share sheet to split out a part or staff; the full score is always kept. Mute the other staves and set their volumes in Details first — what you hear is what you export.</p>
+<h3>Print layout</h3>
+<p>Exported PDFs are vector typeset: Bravura music font, with beams, slurs, ornaments, chord symbols, repeats and multi-voice rests drawn to notation conventions. Collision avoidance, notehead clearance and line breaks are calibrated, so what you see is what you print — sharp at any zoom.</p>
 <h2>Acknowledgements</h2>
 <ul>
 <li><strong>Bravura</strong> music font — published by Steinberg, SIL Open Font License 1.1</li>
