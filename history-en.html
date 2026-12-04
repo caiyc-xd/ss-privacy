@@ -40,9 +40,24 @@
   </nav>
 </header>
 <main>
-<p class="muted">Note: descriptions of paid features in 1.3 and earlier entries describe the historical state. Since 1.4, four optional tips unlock nothing; current messaging follows the 1.4 wording.<br>Availability (2026-12-02): in mainland China, V1.2 / V1.3 were rejected over ICP filing and older builds were removed; the filing is being processed and the app is temporarily unavailable there. V1.3 is live in Hong Kong, Macao, Taiwan and overseas; V1.4 is under review and ships outside mainland China first.</p>
-<p class="muted">Jump to:<a href="#v1-4">1.4</a> · <a href="#v1-3">1.3</a> · <a href="#v1-2">1.2</a> · <a href="#v1-1">1.1</a> · <a href="#v1-0">1.0</a></p>
+<p class="muted">Note: descriptions of paid features in 1.3 and earlier entries describe the historical state. Since 1.4, four optional tips unlock nothing; current messaging follows the 1.4 wording.<br>Current version: V1.5 is available in Apple's 170+ countries and regions.</p>
+<p class="muted">Jump to:<a href="#v1-5">1.5</a> · <a href="#v1-4">1.4</a> · <a href="#v1-3">1.3</a> · <a href="#v1-2">1.2</a> · <a href="#v1-1">1.1</a> · <a href="#v1-0">1.0</a></p>
 <h1>Version history</h1>
+<h2 id="v1-5">1.5 (build 1)</h2>
+<h3>New features</h3>
+<ul>
+<li><strong>Themes and paper colours</strong>: Light, Dark and Eye-care themes (the eye-care palette uses the standard eye-care green). In Light mode only, eight paper colours are available: white, light blue, light orange, light green, light yellow, light pink, light lavender and light grey; Dark and Eye-care keep their fixed palettes. In Dark mode every SMuFL glyph (clefs, time signatures, noteheads, braces, articulations and performance text) and every UI label lightens together. The screen changes only; exports stay black on white.</li>
+<li><strong>Playlist transport</strong>: Previous and Next appear in the transport bar whenever the playlist has two or more pieces. Control Center and the Lock Screen register the same commands, available when either Control Center playback or background playback is on. Shuffle now uses the real play history, so Previous returns to the piece you just heard.</li>
+<li><strong>Unlimited scores</strong>: the 50-item score library limit and the 200-item playlist limit are gone. Your collection is never trimmed; the navigation history keeps its own separate cap.</li>
+<li><strong>Note details for beginners</strong>: solfege names (Do/Re/Mi...), pitch registers (small octave, one-line octave c1, great octave, contra octave), and sharps, flats, double sharps, double flats and naturals, with key-signature accidentals explained separately from printed accidentals.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li><strong>Playback cursor</strong>: no more brief backward jumps when an audio buffer boundary arrives. Whole-measure rests now move the cursor across the bar instead of pinning it at the barline. When the top staff has no note on a beat, the lower staff is interpolated from shared positions, so adjacent beats are no longer crammed together (Minuet m17: second-to-third beat gap 13.6pt to 16.2pt).</li>
+<li><strong>Continuous playback</strong>: the review request is no longer skipped by an early return during track changes. After deleting a playlist item, the current index and history are relocated by item id.</li>
+<li><strong>Note details</strong>: quarter-tone solfege keeps its original accidental prefix; extreme octaves get a fallback register name.</li>
+<li><strong>Tips</strong>: stale error messages are cleared when products load or a purchase starts, so cancelling no longer leaves an old failure on screen.</li>
+</ul>
 <h2 id="v1-4">1.4 (build 1)</h2>
 <h3>New features</h3>
 <ul>
