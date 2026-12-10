@@ -40,9 +40,29 @@
   </nav>
 </header>
 <main>
-<p class="muted">Note: descriptions of paid features in 1.3 and earlier entries describe the historical state. Since 1.4, four optional tips unlock nothing; current messaging follows the 1.4 wording.<br>Current version: V1.5 is available in Apple's 170+ countries and regions.</p>
-<p class="muted">Jump to:<a href="#v1-5">1.5</a> · <a href="#v1-4">1.4</a> · <a href="#v1-3">1.3</a> · <a href="#v1-2">1.2</a> · <a href="#v1-1">1.1</a> · <a href="#v1-0">1.0</a></p>
+<p class="muted">Note: descriptions of paid features in 1.3 and earlier entries describe the historical state. Since 1.4, four optional tips unlock nothing; current messaging follows the 1.4 wording.<br>Current version: V1.6 is available in Apple's 170+ countries and regions.</p>
+<p class="muted">Jump to:<a href="#v1-6">1.6</a> · <a href="#v1-5">1.5</a> · <a href="#v1-4">1.4</a> · <a href="#v1-3">1.3</a> · <a href="#v1-2">1.2</a> · <a href="#v1-1">1.1</a> · <a href="#v1-0">1.0</a></p>
 <h1>Version history</h1>
+<h2 id="v1-6">1.6 (build 1)</h2>
+<h3>New features</h3>
+<ul>
+<li><strong>Reorderable playlist</strong>: long-press a piece and drag it up or down to reorder it; the new order is saved on release. Reordering during playback never interrupts the current piece, and the Now Playing marker follows the piece rather than a fixed row.</li>
+<li><strong>Transposing instruments, spelled out</strong>: note details add a Written / sounding row — a selected note shows the pitch on the page and the pitch you hear (for example F5 -&gt; E-flat 4) together with the transposition in effect. Transposition &amp; key now lists the instruments actually used and the measures they cover.</li>
+<li><strong>Score-only mode</strong>: the floating button sits on the score and no longer covers the key / status line, even with the practice controls expanded.</li>
+<li><strong>Transport bar rebuilt</strong>: zoom, restart and previous on the left, play in the centre, next, export and expand on the right. Open moves into the top-left menu and labels no longer wrap on narrow screens.</li>
+<li><strong>One large-text switch</strong>: the former Large text / Large buttons / two auto-hide switches overlapped. They are now Large text (which also enlarges buttons and touch targets) plus Auto-hide practice controls, and system menus and sheets scale with the same setting.</li>
+<li><strong>Built-in examples in English</strong>: example titles and composers follow the interface language, and the cross-staff arpeggio example labels its instrument changes in both Chinese and English (Harp, Piano, Celesta), with the Piano label no longer running into the composer credit.</li>
+<li><strong>Tap a symbol to learn it</strong>: clefs, key signatures, time signatures and dynamics open Symbol details. A key signature lists the sharps or flats from left to right and names the major key and its relative minor.</li>
+<li><strong>Score-only mode, refined</strong>: the floating button can be dragged to either edge and dims when idle while its border stays visible; when the normal button is hidden, tapping blank score space, outside a page or a symbol-free area still reveals the Exit button.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li><strong>Layout closer to the printed page</strong>: line and page breaks follow the music instead of break markers stored in the file. Measures no longer reserve an empty time-signature slot at their left edge (about four staff spaces per measure), and the clearance between notes and rests in the same measure is computed from the actual geometry.</li>
+<li><strong>Playlist advancing to a pickup score</strong>: the tempo is synced before playback starts, so rebuilding no longer replays the first few dozen milliseconds (heard as a double attack).</li>
+<li><strong>Instrument list</strong>: a score that registers one instrument several times no longer reports &quot;10 instruments&quot; in note details.</li>
+<li><strong>Rotation / startup stability</strong>: no more rare crashes or half-rendered screens when the orientation changes. The 40+ lifecycle modifiers are split into three AnyView-separated chunks, removing a stack overflow at onAppear and a key-path metadata crash on real devices; the key-path theme modifier now lives in the non-generic body.</li>
+<li><strong>No white gaps on iPhone corners</strong>: the full-screen background now extends under the notch, Dynamic Island, landscape bottom edge and portrait over-scroll areas in the active theme colour instead of the system white.</li>
+</ul>
 <h2 id="v1-5">1.5 (build 1)</h2>
 <h3>New features</h3>
 <ul>
